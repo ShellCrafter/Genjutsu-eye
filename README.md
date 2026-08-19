@@ -43,4 +43,4 @@ It features **morphing transitions** between eye forms with **smooth rotation** 
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/sharingan-eye-animation.git
+git clone https://github.com/ShellCrafter/Genjutsu-eye.git
