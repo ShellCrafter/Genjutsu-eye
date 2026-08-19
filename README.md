@@ -1,7 +1,7 @@
 <h1 align="center">👁️ Sharingan Eye Animation</h1>
 <p align="center">
   <b>A Stunning CSS-Only Sharingan Animation</b><br>
-  Created with ❤️ by <b>Welmia (Muhammed Rishdin)</b>
+  Created with ❤️ by <b>Welmia</b>
 </p>
 
 ---
